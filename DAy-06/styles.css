@@ -1,0 +1,22 @@
+body{
+    /* background-image: url("https://i.pinimg.com/736x/87/4b/ef/874bef1f965830119da0aeb23057ecdf.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top right;
+    background-attachment: fixed; */
+
+    background: url("https://i.pinimg.com/736x/87/4b/ef/874bef1f965830119da0aeb23057ecdf.jpg") fixed no-repeat red top right ;
+
+}
+
+
+
+/* div { */
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: red; */
+
+    /* shorthand property for setting border  */
+    /* border: 2px solid red; */
+
+/* } */

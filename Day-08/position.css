@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+}
+
+
+.parent{
+    border: 1px solid gray;
+    height: 400px;
+    margin: 100px;
+    position: relative;
+}
+
+.relative{
+    background-color: aqua;
+    border: 1px solid red;
+    padding: 20px;
+    width: 100px;
+
+    /* relative position works with espect to its original position. */
+    position: relative;   
+
+    /* top ,left ,right and bottom */
+    top: 50px;
+    left: 200px;
+}
+
+
+.absolute{
+    background-color: red;
+    border: 1px solid green;
+    padding: 20px;
+    color: white;
+    width: 100px;
+
+    /* absolute position works with respect to its nearest parent position. */
+    position: absolute;
+    top: 50px;
+    left: 200px;
+
+
+}
+
+
+
+.fixed{
+    background-color: greenyellow;
+    border: 1px solid green;
+    padding: 20px;
+
+    position: fixed;
+    width: 100%;
+
+
+}
+
+
+
+.sticky{
+    background-color: red;
+    border: 1px solid green;
+    padding: 20px;
+    color: white;
+
+   position: sticky;
+   top: 80px;
+
+
+}

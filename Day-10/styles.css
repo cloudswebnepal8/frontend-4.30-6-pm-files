@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+}
+
+.animate {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    width: 140px;
+    animation-name: animate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    position: relative;
+}
+
+/* 
+@keyframes identifier {
+    
+} */
+
+@keyframes animate {
+    /* from{
+        left: 0;
+
+    }
+    to{
+
+        left: 520px;
+    } */
+
+    0% {
+        top: 0;
+        left: 0;
+    }
+
+    25% {
+        top: 0;
+        left: 518px;
+
+    }
+
+    50% {
+        top: 280px;
+        left: 518px;
+    }
+
+    75% {
+         top: 282px;
+        left: 0;
+    }
+
+    100% {
+        top: 0;
+        left: 0;
+    }
+
+}
+
+/* 0,25,50,75 and 100  */

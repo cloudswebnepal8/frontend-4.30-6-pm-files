@@ -1,0 +1,23 @@
+/* css syntax  */
+/* selector{
+    property:value
+} */
+
+/* selectors are of 3 types  */
+/* element selector
+class selector
+id selector */
+
+/* types  */
+/* internal css - We apply css inside head tag using style tag.We donot need to create any separate external css file.
+
+
+external css-we first create an external separate css file and then connect that file to html inside head tag using link tag.
+
+
+inline css-we apply css using style within element. */
+
+
+h1{
+    color: aqua;
+}

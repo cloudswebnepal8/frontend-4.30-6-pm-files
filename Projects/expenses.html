@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <style>
+        body { font-family: Arial; background: #ecfdf5; text-align: center; padding: 30px; }
+        .box { background: white; padding: 25px; border-radius: 12px; }
+        input, button { padding: 10px; margin: 5px; }
+        button { background: #059669; color: white; border: 0; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Expense Tracker</h2>
+        <input id="name" placeholder="Item name">
+        <input id="amount" type="number" placeholder="Amount">
+        <button onclick="addExpense()">Add Expense</button>
+        <p id="result"></p>
+        <ul id="list"></ul>
+    </div>
+
+    <script>
+        let expenses = [{ name: "Apple", amount: 100 }];
+
+        function showExpenses() {
+            let total = 0;
+            document.getElementById("list").innerHTML = "";
+
+            for (let e of expenses) {
+                total += e.amount;
+                document.getElementById("list").innerHTML +=
+                    `<li>${e.name} - Rs. ${e.amount}</li>`;
+            }
+
+            document.getElementById("result").innerText = "Total: Rs. " + total;
+        }
+
+        function addExpense() {
+            let name = document.getElementById("name").value;
+            let amount = Number(document.getElementById("amount").value);
+
+            if (name === "" || amount <= 0) return;
+
+            expenses.push({ name, amount });
+            document.getElementById("name").value = "";
+            document.getElementById("amount").value = "";
+            showExpenses();
+        }
+
+        showExpenses();
+    </script>
+</body>
+</html>
